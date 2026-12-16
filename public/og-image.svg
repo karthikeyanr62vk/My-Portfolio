@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e6f4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="80" y="220" font-family="Segoe UI, Roboto, Arial" font-size="64" fill="#0f172a" font-weight="800">Karthikeyan R</text>
+  <text x="80" y="300" font-family="Segoe UI, Roboto, Arial" font-size="34" fill="#0369a1">Software Developer | Web Developer | IT Student</text>
+  <rect x="80" y="360" width="1040" height="2" fill="#bae6fd"/>
+  <text x="80" y="420" font-family="Segoe UI, Roboto, Arial" font-size="28" fill="#334155">React • Node.js • MongoDB • TailwindCSS</text>
+</svg>
+
+
+
+
